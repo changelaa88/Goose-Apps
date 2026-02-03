@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frostbound: A Winter Adventure</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Snowflakes animation -->
+    <div class="snowflakes" aria-hidden="true">
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+    </div>
+
+    <div class="game-container">
+        <header>
+            <h1>❄️ Frostbound ❄️</h1>
+            <p class="subtitle">A Winter Adventure</p>
+        </header>
+
+        <main class="story-panel">
+            <div id="story-image" class="story-image"></div>
+            <div id="story-text" class="story-text"></div>
+            <div id="choices" class="choices"></div>
+        </main>
+
+        <footer>
+            <button id="restart-btn" class="restart-btn" onclick="restartGame()">🔄 Start Over</button>
+            <div class="progress">
+                <span id="path-indicator"></span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
